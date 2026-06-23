@@ -1,0 +1,198 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_qUfUVk": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_kB9LrB": {
+          "type": "caption",
+          "settings": {
+            "caption": "CONTACT",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_FptCBY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get in Contact with Us",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_U8hLrx": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>At the Best Brownie Co, we don’t just bake brownies—we aim to create moments of pure indulgence and unforgettable chocolate experiences.</p>"
+          }
+        },
+        "text_4HMgkJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>OPENING HOURS: MONDAY - FRIDAY, 9AM - 4PM</p>",
+            "text_style": "body"
+          }
+        },
+        "text_XLh4KD": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>General queries and order changes: <a href=\"mailto:orders@bestbrownieco.com\" target=\"_blank\" title=\"mailto:orders@bestbrownieco.com\">orders@bestbrownieco.com</a>      </li><li>Business-related queries and opportunities: <a href=\"mailto:corporate@bestbrownieco.com\" target=\"_blank\" title=\"mailto:corporate@bestbrownieco.com\">corporate@bestbrownieco.com</a></li><li>Marketing, Press, and Social Media: <a href=\"mailto:marketing@bestbrownieco.com\" target=\"_blank\" title=\"mailto:marketing@bestbrownieco.com\">marketing@bestbrownieco.com</a></li></ul>",
+            "text_style": "body"
+          }
+        },
+        "extra_text_6qQmN6": {
+          "type": "extra-text",
+          "settings": {
+            "extra-text": "<p>SUPPORT CHAT - OPENING HOURS: MONDAY - FRIDAY, 9AM - 4PM</p>"
+          }
+        },
+        "text_dmqtmV": {
+          "type": "text",
+          "settings": {
+            "text": "<ol><li>Speak to one of our support team: <a href=\"#\" target=\"_blank\" title=\"#\">Open Support Chat Window</a><br/></li></ol><p>Every bite is designed to be chewy on the edges, fudgy in the centre, and bursting with real chocolate flavour -exactly as a brownie</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_kB9LrB",
+        "heading_FptCBY",
+        "highlight_text_U8hLrx",
+        "text_4HMgkJ",
+        "text_XLh4KD",
+        "extra_text_6qQmN6",
+        "text_dmqtmV"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_1.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 72,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_ggAVCj": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_NJmtpd": {
+          "type": "caption",
+          "settings": {
+            "caption": "our kitchen",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_m6dCQm": {
+          "type": "heading",
+          "settings": {
+            "heading": "Order Collections & Best Brownie Co. Kitchen Tours",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_JJAi7b": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>We don’t currently offer a click-and-collect service from our bakery near Oxford, UK – but watch this space, as local brownie collections may be available in the future!</p>"
+          }
+        },
+        "text_xrTfjJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Curious about how our brownies are made? You’re not alone – we get asked all the time. While our brownie kitchen isn’t open to the public day-to-day, we do occasionally offer behind-the-scenes tours for those who want to see the craft (and the chocolate) up close.  Tours are limited, must be booked in advance, and are subject to availability due to health and safety regulations. If you’d love to visit, get in touch and we’ll let you know when the next space opens up.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_gjW6yG": {
+          "type": "button",
+          "settings": {
+            "button_label": "Sign Up",
+            "button_link": "https://bestbrownie.com/account/",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "caption_NJmtpd",
+        "heading_m6dCQm",
+        "highlight_text_JJAi7b",
+        "text_xrTfjJ",
+        "button_gjW6yG"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_10.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "two_grid_custom_section_bjtwjH": {
+      "type": "two-grid-custom-section",
+      "settings": {
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "gift-image-one": "shopify://shop_images/Box_3.png",
+        "heading-one": "Have a Question? Read our FAQ",
+        "content-one": "<p>Explore our range of gifts for every special occasion.</p>",
+        "button_label_one": "Read More",
+        "button_link_one": "shopify://pages/faqs",
+        "gift-image-two": "shopify://shop_images/Rectangle_30.png",
+        "heading-two": "Start Exploring",
+        "content-two": "<p>16 flavours, choose for brownies, bars or bites. Ideal for gifts or for the ultimate indulgence at home or at work.</p>",
+        "button_label_two": "Shop Now",
+        "button_link_two": "shopify://collections/all"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "contact-form",
+    "image_with_text_qUfUVk",
+    "image_with_text_ggAVCj",
+    "two_grid_custom_section_bjtwjH"
+  ]
+}

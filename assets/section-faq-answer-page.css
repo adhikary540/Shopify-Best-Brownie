@@ -1,0 +1,280 @@
+.faq-left {
+    width: 68%;
+    float: left;
+}
+
+.faq-right {
+    width: 28%;
+    float: right;
+}
+
+.faq-right{
+  margin:30px 0; 
+}
+
+
+/*=========================================*/
+
+.faq-left .breadcrumb p {
+	color: #C18948;
+	font-size: 14px;
+	line-height: 14px;
+	padding: 0px;
+	margin: 0px 0px 15px 0px;
+    font-family: Calibri;
+}
+
+.faq-left .breadcrumb p a {
+	color: #C18948;
+	text-decoration: none;
+}
+
+.faq-left .breadcrumb p a:hover { color: #fff; }
+
+
+.head {
+	font-family: Canela Light Trial;
+	color: #ecebe5;
+	font-size: 48px;
+	line-height: 52px;
+	width: 80%;
+	padding: 0;
+	margin: 0 0 40px;
+}
+
+
+.highlight-content {
+	color: #000;
+}
+
+
+.highlight-content {
+	color: #C18948;
+	font-size: 16px;
+	font-family: Calibri;
+	padding: 0px;
+	margin: 0px 0px 40px 0px;
+	line-height: 26px;
+}
+
+
+.plain-content {
+	color: #ECEBE5; 
+    font-size: 16px;
+	font-family: Calibri;
+	padding: 0px;
+	margin: 0px 0px 50px 0px !important;
+	line-height: 26px;
+}
+
+
+.ans-faq-section h3 { 
+  font-size: 34px; 
+  line-height: 38px !important;
+  padding:0;
+  margin:0 0 25px;
+  color: #c18948;
+  font-family: Canela Light Trial;
+  text-decoration:none;
+  text-decoration-thickness: auto;
+  text-decoration-thickness: auto; }
+
+
+.accordion-ans a {
+	font-size: 16px;
+	color: #ecebe5;
+	text-align: left;
+	padding: 15px 10px;
+	border-bottom: 1px solid #C18948;
+	width: 100%;
+	float: left;
+	text-decoration: none;
+	font-family: Calibri;
+	position: relative;
+}
+
+.accordion-ans a::before {
+	content: "";
+	display: inline-block;
+	width: 16px;
+	height: 18px;
+	background-image: url(/cdn/shop/files/aa.png);
+	background-size: cover;
+	margin-right: 25px;
+}
+
+.accordion-ans a::after {
+	content: "";
+	display: inline-block;
+	width: 16px;
+	height: 18px;
+	background-image: url(/cdn/shop/files/bac.png?v=1744380600);
+	background-size: cover;
+	margin-right: 3px;
+	float: right;
+}
+
+.accordion-ans a:hover {
+	background: #512836;
+}
+
+.accordion-ans a:first-child {
+	border-top: 1px solid #C18948;
+}
+
+.faq-right-heading {
+	padding: 0px;
+	margin: 0px;
+}
+
+.faq-right-heading h2 {
+	color: #c18948;
+	font-size: 28px;
+	font-family: Canela Light Trial;
+	margin: 20px 0px 30px;
+	padding: 0;
+	line-height: 28px;
+}
+
+.faq-right-text {
+	color: #ecebe5;
+	font-size: 20px;
+	font-family: Calibre;
+	line-height: 26px;
+	margin: 0 0 25px;
+	padding: 0;
+}     
+
+.ans-faq-table table {
+	background: #5c2925;
+	
+}
+
+.table-container table tr td { padding:
+2px 4px; font-size: 12px; }
+
+.table-container table tr th { padding:
+2px 4px; font-size: 12px; font-family: Calibre;  }
+
+
+.faq-ans-butn {
+	border: 2px solid #C18948;
+	color: #c18948;
+	width: 62%;
+	background: none;
+	font-size: 16px;
+	--border-opacity: 0;
+	font-family: Calibre;
+	font-weight: 500;
+	display: flex;
+	justify-content: space-between;
+}
+
+.faq-ans-butn:hover { background:#fff; color: #4C2A35; }
+
+
+.faq-right-image img {
+	width: 100%;
+	height: auto;
+	object-fit: contain;
+}
+
+.table-container { overflow-x: auto; }
+
+.ans-faq-section {
+	padding: 100px 0px;
+}
+
+/*=================================================*/
+   /*=Responsive=*/
+/*=================================================*/
+
+/* large desktop :2160px. */
+@media (min-width: 2160px) and (max-width: 3840px) { }
+
+/* large desktop :2001px. */
+@media (min-width: 1600px) and (max-width: 2159px) { }
+
+
+/* desktop 1200px to 1600px */
+@media (min-width: 1200px) and (max-width: 1599px) { }
+
+
+/* Normal desktop :992px. */
+@media (min-width: 992px) and (max-width: 1199px) { }
+
+
+/* Tablet desktop :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+
+.head {
+	
+	font-size: 30px;
+	line-height: 40px;
+	width: 100%;
+	padding: 0;
+	margin: 0 0 30px;
+}
+
+.highlight-content { margin: 0 0 20px; }
+
+.btn-explore { font-size: 15px; }
+
+  
+}
+
+
+/* Tablet desktop :320px. */
+@media (min-width: 320px) and (max-width: 767px) {
+
+
+.faq-left {
+	width: 100%;
+	float: left;
+}
+
+.faq-right {
+	width: 100%;
+	float: left;
+	margin: 0px 0px 30px 0px;
+}
+
+.faq-left .breadcrumb p  { margin: 0 0 15px; }
+
+.head { font-size: 30px;
+  line-height: 40px; margin: 0 0 20px; width: 100%;  }
+
+  
+.highlight-content { margin: 0 0 15px; }
+
+
+.ans-faq-section {
+	margin: 20px 0;
+}
+
+
+  .ans-faq-section h3 {
+    font-size: 24px;
+    line-height: 34px !important;
+  }
+
+
+.accordion-ans a { font-size: 16px; padding: 10px 10px;  }
+
+
+.faq-right-heading h2 { margin: 0 0 15px; }
+
+  .faq-right-text { font-size: 16px; line-height: 26px;
+  margin:0 0 20px; }
+
+  .table-container { overflow-x: auto;
+    width: 100%;
+    background: #5c2925; }
+  
+}
+
+
+
+
+
+

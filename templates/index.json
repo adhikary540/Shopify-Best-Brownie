@@ -1,0 +1,321 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "slide-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/home-slider1.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://collections/all",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-left",
+            "text_alignment": "left",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        },
+        "slide_Am79bz": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/home-slider1.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        }
+      },
+      "block_order": [
+        "slide-0",
+        "slide_Am79bz"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "dots",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "collection_list_wx9kBp": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_UGm4ae": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "mothers-day"
+          }
+        },
+        "featured_collection_Pn8C4z": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "ramadan"
+          }
+        },
+        "featured_collection_ATafQi": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "wedding"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_UGm4ae",
+        "featured_collection_Pn8C4z",
+        "featured_collection_ATafQi"
+      ],
+      "settings": {
+        "title": "Special occasion?",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-df787f52-75a4-480c-be2d-73d025d353f9",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_i4akhe": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_TAX449": {
+          "type": "heading",
+          "settings": {
+            "heading": "Signature Collection",
+            "heading_size": "h1"
+          }
+        },
+        "text_rmTyXG": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Indulge in our signature Brownie – a unique creation where our rich, fudgey brownies meets our gourmet marshmallows, crafted exclusively by us. </p>",
+            "text_style": "body"
+          }
+        },
+        "button_JawQyV": {
+          "type": "button",
+          "settings": {
+            "button_label": "Explore",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_TAX449",
+        "text_rmTyXG",
+        "button_JawQyV"
+      ],
+      "custom_css": [
+        ".c-svg {width: 21px; margin-left: 48px;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_38.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-df787f52-75a4-480c-be2d-73d025d353f9",
+        "color_scheme": "scheme-55f5fe6b-a0e5-4b28-82c0-94df119e5eb3",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_PRiwzG": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_rRNyKh": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle31_3.png",
+            "title": "<a href=\"https://bestbrownie.com/collections/all/classic-collection\" title=\"https://bestbrownie.com/collections/all/classic-collection\">CLASSIC COLLECTION</a>",
+            "text": "<h4><a href=\"/products/biscoff-swirl\" title=\"Biscoff Swirl\">Biscoff Swirl</a></h4>",
+            "link_label": "",
+            "link": "shopify://products/biscoff-swirl"
+          }
+        },
+        "column_MbKmFE": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_31_1.png",
+            "title": "<a href=\"https://bestbrownie.com/collections/all/signature-collection\" title=\"https://bestbrownie.com/collections/all/signature-collection\">SIGNATURE COLLECTION</a>",
+            "text": "<h4><a href=\"/products/oreo-cheesecake\" title=\"Oreo Cheesecake\">Oreo Cheesecake</a></h4>",
+            "link_label": "",
+            "link": "shopify://products/oreo-cheesecake"
+          }
+        },
+        "column_rWBDg7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_31_2.png",
+            "title": "<a href=\"https://bestbrownie.com/collections/all/classic-collection\" title=\"https://bestbrownie.com/collections/all/classic-collection\">CLASSIC COLLECTION</a>",
+            "text": "<h4><a href=\"/products/nutella-swirl\" title=\"Nutella Swirl\">Nutella Swirl</a></h4>",
+            "link_label": "",
+            "link": "shopify://products/nutella-swirl"
+          }
+        },
+        "column_rcEeen": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_31_4.png",
+            "title": "<a href=\"https://bestbrownie.com/collections/all/arround-the-world\" title=\"https://bestbrownie.com/collections/all/arround-the-world\">AROUND THE WORLD</a>",
+            "text": "<h4><a href=\"/products/chocolate-swirl\" title=\"Chocolate Swirl\">Chocolate Swirl</a></h4>",
+            "link_label": "",
+            "link": "shopify://products/chocolate-swirl"
+          }
+        }
+      },
+      "block_order": [
+        "column_rRNyKh",
+        "column_MbKmFE",
+        "column_rWBDg7",
+        "column_rcEeen"
+      ],
+      "settings": {
+        "title": "Temptation awaits...",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 72,
+        "padding_bottom": 96
+      }
+    },
+    "image_with_text_yefQrF": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_kyPzef": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Start Of Something New",
+            "heading_size": "h2"
+          }
+        },
+        "text_hhaytp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>\"The Best Brownie Bo. was born out of a family passion for baking. Our products are more than brownies, it’s a way to share moments...\"</p>",
+            "text_style": "body"
+          }
+        },
+        "button_4YyqY7": {
+          "type": "button",
+          "settings": {
+            "button_label": "Read Our Story",
+            "button_link": "shopify://pages/about",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_kyPzef",
+        "text_hhaytp",
+        "button_4YyqY7"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_42.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "featured_blog_bBbPhT": {
+      "type": "featured-blog",
+      "custom_css": [
+        ".article-card__excerpt {display: none;}",
+        ".article-card-wrapper .read-more {display: none;}"
+      ],
+      "settings": {
+        "blog": "behind-the-bake",
+        "post_limit": 3,
+        "heading": "Behind the Bake",
+        "sub-heading": "Our behind the scenes look at what makes us tick, whats in development and much more.",
+        "heading_size": "h2",
+        "columns_desktop": 3,
+        "show_view_all": false,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 72,
+        "padding_bottom": 116
+      }
+    },
+    "174679710001f74caa": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_MLw9Mt": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "UCCHVp"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_MLw9Mt"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "collection_list_wx9kBp",
+    "image_with_text_i4akhe",
+    "multicolumn_PRiwzG",
+    "image_with_text_yefQrF",
+    "featured_blog_bBbPhT",
+    "174679710001f74caa"
+  ]
+}

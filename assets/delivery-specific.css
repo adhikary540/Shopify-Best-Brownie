@@ -1,0 +1,340 @@
+.media>*:not(.zoom):not(.deferred-media__poster-button) {
+    display: block;
+    max-width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: contain !important;
+} 
+
+.image-with-text__text p {
+    width: 100% !important;
+    font-size: 16px !important; 
+}
+
+.deliveryshipping .image-with-text__text p {
+    font-size: 20px !important; 
+}
+
+.image-with-text__text.rte.body p{
+    margin-top: 10px !important;
+ }
+
+.image-with-text__text.rte.highlight-text p {
+    color: #c18948 !important;
+    margin-top: 10px !important; 
+}
+.image-with-text__text--caption {
+    color: #c18948!important;
+    margin: 7px 0 !important;
+    font-weight: 600;
+} 
+.section-template--17383161102471__main-padding {
+    display: none !important;
+}
+.image-with-text__grid .image-with-text__content {
+    padding: 15px !important;    
+}  
+
+.image-with-text__grid .image-with-text__media-item{
+    padding: 15px !important;    
+}   
+
+.image-with-text__heading.inline-richtext {
+    font-size: 48px !important; 
+    line-height: 52px !important; 
+}
+.image-with-text__content ul li, .image-with-text__content ol li {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    font-family: Calibri;
+} 
+.rich-text__blocks {
+    max-width: 74rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: end;
+    gap: 20px;
+}
+
+.rich-text__buttons {
+    display: inline-flex;
+    justify-content: left !important;
+    gap: 0rem;
+    width: 88%;
+    max-width: 43rem;
+    word-break: break-word;
+} 
+
+.rich-text__buttons .button {
+    background-color: #c18948;
+    border-radius: 10px;
+    color: #27151b !important;
+    font-family: 'Calibri' !important;
+    padding: 4px 28px;
+    width: 65%;
+    font-size: 22px;
+}
+
+.rich-text__text.rte.scroll-trigger.animate--slide-in {
+    margin-top: 18px !important;   
+    font-size: 26px !important;   
+}
+
+.rich-text__blocks {
+    max-width: 107rem !important;
+    display: inline-flex;
+    align-items: flex-end;
+    justify-content: end;
+    gap: 20px;
+    row-gap: 20px;
+    column-gap: 20px;
+    align-content: stretch;
+    flex-direction: row;
+} 
+
+.deliveryshipping.section-template--17176229380257__delivery_shipping_table_Vz7EGD-padding.gradient.color-scheme-2 {
+ width: 100% !important;
+ margin: 0 auto;
+}
+
+.track-form button[type="submit"] { 
+  padding: 12px 30px 14px !important; 
+}
+
+.grid--even_class {
+  border-bottom: 1px solid #fff;
+  padding: 0px 0px 30px 0px;
+  margin: 0;
+}
+.deliveryshipping__inner {
+    row-gap: 0px;
+    padding: 0% 15%;
+}    
+.deliveryshipping.section-template--17176229380257__delivery_shipping_table_Vz7EGD-padding.gradient.color-scheme-2 {
+    padding-top: 0;
+}
+
+#shopify-section-template--17176229380257__rich_text_aX4DRA {
+    background-image: url(/cdn/shop/files/BG_Curve_straging_bottom_new.png?v=1733299264);
+    background-size: cover;
+    margin-top: -45px;
+} 
+
+.header-wrapper{
+  background-color: #FFBB00; 
+}  
+#shopify-section-template--17176229380257__main{
+  background-color: #FFBB00; 
+}
+
+.deliveryshipping.section-template--17176229380257__delivery_shipping_table_Vz7EGD-padding.gradient.color-scheme-2 {
+    overflow: hidden;
+}
+
+.main-page-title {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 110%;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 20px !important;
+}
+
+.rte.scroll-trigger.animate--slide-in.pgContent {
+    color: #fff;
+    font-size: 40px;
+    margin: 0 auto;
+    padding: 10px 0 20px 0;
+    font-weight: 600;
+    line-height: 129%;
+    text-align: center;
+}
+.grid__custom_item {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border-bottom: 1px solid #C18948;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+ .image-with-text__text.grid_left.rte {
+    width: 50%;
+}
+.grid__custom_item h4 {
+    font-family: Source Serif Pro;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 110%; 
+    text-align: left;
+    color: hsla(0, 0%, 100%, 1);
+}
+ .grid__custom_item p {
+    font-family: Source Sans Pro;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 183%;
+    text-align: left;
+}
+
+ .image-with-text__text.grid_left.rte p {
+    color: #c18948 
+}
+.deliveryshipping.section-template--17176229380257__delivery_shipping_table_Vz7EGD-padding.gradient.color-scheme-2 {
+    width: 90%;
+    margin: 0 auto;
+}
+ .image-with-text__text.grid_right.rte {
+    width: 50%;
+}
+
+.track-form button[type=submit] {
+    padding: 8px 8px 8px 25px !important;
+}
+.rich-text__heading span {
+  position:relative;
+} 
+.rich-text__heading span:after {
+    content: url(https://cdn.shopify.com/s/files/1/0626/3151/0177/files/delivery-bites-large.svg?v=1736932144)!important;
+    position: absolute;
+    top: 26px;
+    left: -13px;
+    margin-bottom: 27px;
+} 
+
+.section-sections--17149944496289__footer-padding {
+      padding-top: 69px;
+      padding-bottom: 15px;
+  }  
+
+.grid__custom_item.border-none {
+    border-bottom: 0 !important;
+    padding-bottom: 10px !important;
+} 
+
+
+.image-with-text__text h4 {
+	font-size: 24px;
+	color: #ECEBE5;
+	font-family: Canela Light Trial;
+}
+
+
+.image-with-text__text {
+	color: #C18948;
+} 
+
+.image-with-text__heading {
+	font-size: 48px;
+	color: #ECEBE5;
+	font-family: Canela Light Trial;
+}
+
+.image-with-text__text ul li {
+	color: #ECEBE5;
+	font-size: 16px;
+}
+
+body.delivery .rich-text__heading {
+	font-size: 40px !important;
+	color: #ECEBE5 !important;
+	font-family: Canela Light Trial !important;
+} 
+
+
+.rich-text__blocks { flex-wrap: wrap;  }
+
+.smaller-image {
+	margin: 20px 0px;
+}
+
+.smaller-image img.img-two {
+    width: 107px;
+    margin: 0 0 0 20px;
+}
+
+/*=================================================================*/
+
+
+/* large desktop :2160px. */
+@media (min-width: 2160px) and (max-width: 3840px) { }
+
+
+
+/* large desktop :2001px. */
+@media (min-width: 1401px) and (max-width: 2159px) { }
+
+
+
+
+/* desktop 1200px to 1600px */
+@media (min-width: 1200px) and (max-width: 1400px) { }
+
+
+/* Normal desktop :992px. */
+@media (min-width: 992px) and (max-width: 1199px) { }
+
+
+/* Tablet desktop :768px. */
+@media (min-width: 768px) and (max-width: 991px) { }
+
+
+/* Tablet desktop :320px. */
+@media (min-width: 320px) and (max-width: 767px) {
+
+.image-with-text.image-with-text--no-overlap.isolate.collapse-corners.scroll-trigger.animate--slide-in {
+	margin: 0px;
+}
+
+.rte ul, .rte ol {
+	list-style-position: inside;
+	padding-left: 0rem;
+}
+
+.deliveryshipping__inner {
+	row-gap: 0px;
+	padding: 0% 4%;
+}
+
+.rich-text__heading {
+	font-size: 23px;
+	text-align: center;
+	padding: 0px;
+	margin: 0px auto;
+	line-height: 23px;
+}
+
+  .image-with-text__text h4 { font-size: 16px; }
+
+  .rich-text__buttons .button {
+    width: 100%;
+  }
+}
+
+
+.delivery .image-with-text__text p {
+	margin: 20px 0px 20px 0px !important;
+	padding: 0px !important;
+	color: #ECEBE5;
+	font-size: 16px !important;
+	line-height: 26px;
+	width: 83%;
+	text-align: left;
+	font-family: 'Calibre';
+}
+
+
+.delivery .smaller-image {
+	margin: 26px 0px !important;
+}
+
+
+
+
+
+
+
+

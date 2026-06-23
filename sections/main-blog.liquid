@@ -1,0 +1,222 @@
+{{ 'component-article-card.css' | asset_url | stylesheet_tag }}
+{{ 'component-card.css' | asset_url | stylesheet_tag }}
+{{ 'section-main-blog.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  .hide{display:none;} 
+{%- endstyle -%}
+
+{%- paginate blog.articles by 4 -%} 
+  <div class="main-blog page-width section-{{ section.id }}-padding">
+    <h1 class="title--primary{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+      {{ blog.title | escape }}
+    </h1> 
+    <div class="blog-page-content">
+      {{ section.settings.blog_content }} 
+    </div>  
+
+    <div class="collection-tagging">        
+      <ul class="tag-nav">   
+        <li><a href="{{ blog.url }}" class="active all">All</a></li>  
+       {% for tag in blog.all_tags %}
+         {% if current_tags contains tag %}
+            <li>
+              <a href="{{ blog.url }}/tagged/{{ tag | handle }}" class="active">  
+               {{ tag }}
+              </a>
+            </li>
+             {% else %}
+            <li>
+              <a href="{{ blog.url }}/tagged/{{ tag | handle }}">  
+               {{ tag }}
+              </a>
+            </li>
+           {% endif %}
+         {% endfor %} 
+      </ul>
+    </div>
+
+    <div class="blog-articles {% if section.settings.layout == 'collage' %}blog-articles--collage{% endif %}">
+      {%- for article in blog.articles -%}
+        <div
+          class="blog-articles__article article{% if settings.animations_reveal_on_scroll %} blg-class-{{ forloop.index }} scroll-trigger animate--slide-in{% endif %}"
+          {% if settings.animations_reveal_on_scroll %}
+            data-cascade
+            style="--animation-order: {{ forloop.index }};"
+          {% endif %}
+        >
+          {%- render 'article-card',
+            article: article,
+            media_height: section.settings.image_height,
+            media_aspect_ratio: article.image.aspect_ratio,
+            show_image: section.settings.show_image,
+            show_date: section.settings.show_date,
+            show_author: section.settings.show_author,
+            show_excerpt: true
+          -%}
+        </div>
+      {%- endfor -%}
+    </div>
+
+  
+     {% comment %}
+        {%- render 'pagination', paginate: paginate -%}
+     {% endcomment %}  
+
+     {%- if paginate.pages > 1 -%}
+     <input type="hidden" value="{{ paginate.next.url }}" data-next-url>
+          <input type="hidden" value="{{ paginate.pages }}" data-total-pages>
+            <input type="hidden" value="{{ paginate.current_page  }}" data-current-page>
+            <div class="load-more_wrap">
+              <button class="btn js-load-more button">
+                <span load-more-text>Load more</span>
+                <span class="hide" loader>Loading...</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15.5398 7.42578C15.7169 7.625 15.7169 7.81315 15.5398 7.99023L8.56718 14.9297C8.39009 15.1289 8.21301 15.1289 8.03593 14.9297L1.06327 7.99023C0.886187 7.81315 0.886187 7.625 1.06327 7.42578L1.72733 6.76172C1.90442 6.58464 2.09257 6.58464 2.29179 6.76172L7.43827 11.9082V0.585938C7.43827 0.320312 7.57108 0.1875 7.83671 0.1875H8.7664C9.03202 0.1875 9.16483 0.320312 9.16483 0.585938V11.9082L14.3113 6.76172C14.5105 6.58464 14.6987 6.58464 14.8758 6.76172L15.5398 7.42578Z"/>
+                </svg>
+              </button> 
+            </div> 
+       {%- endif -%}
+  </div>
+{%- endpaginate -%} 
+
+{% schema %}
+{
+  "name": "t:sections.main-blog.name",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "layout",
+      "options": [
+        {
+          "value": "grid",
+          "label": "t:sections.main-blog.settings.layout.options__1.label"
+        },
+        {
+          "value": "collage",
+          "label": "t:sections.main-blog.settings.layout.options__2.label"
+        }
+      ],
+      "default": "collage",
+      "label": "t:sections.main-blog.settings.layout.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_image",
+      "default": true,
+      "label": "t:sections.main-blog.settings.show_image.label"
+    },
+    {
+      "type": "select",
+      "id": "image_height",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "t:sections.main-blog.settings.image_height.options__1.label"
+        },
+        {
+          "value": "small",
+          "label": "t:sections.main-blog.settings.image_height.options__2.label"
+        },
+        {
+          "value": "medium",
+          "label": "t:sections.main-blog.settings.image_height.options__3.label"
+        },
+        {
+          "value": "large",
+          "label": "t:sections.main-blog.settings.image_height.options__4.label"
+        }
+      ],
+      "default": "medium",
+      "label": "t:sections.main-blog.settings.image_height.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_date",
+      "default": true,
+      "label": "t:sections.main-blog.settings.show_date.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_author",
+      "default": false,
+      "label": "t:sections.main-blog.settings.show_author.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    },
+     {
+      "type": "richtext",
+      "id": "blog_content",
+      "label": "blog Content"
+     }   
+  ]
+}
+{% endschema %}
+
+<script>
+   $('.js-load-more').on('click', function() {
+  var $this = $(this),
+      totalPages = parseInt($('[data-total-pages]').val()),
+      currentPage = parseInt($('[data-current-page]').val()) + 1; // Increment the current page
+
+  $this.attr('disabled', true);
+  $this.find('[load-more-text]').addClass('hide');
+  $this.find('[loader]').removeClass('hide');
+
+  var nextUrl = $('[data-next-url]').val().replace(/page=[0-9]+/, 'page=' + currentPage);
+  $('[data-current-page]').val(currentPage);
+
+  $.ajax({
+    url: nextUrl,
+    type: 'GET',
+    dataType: 'html',
+    success: function(responseHTML) {
+      $('.blog-articles').append($(responseHTML).find('.blog-articles').html());
+    },
+    complete: function() {
+      if (currentPage < totalPages) { // Ensure the button is re-enabled only if there are more pages
+        $this.attr('disabled', false);
+        $this.find('[load-more-text]').removeClass('hide');
+        $this.find('[loader]').addClass('hide');
+      } else {
+        $this.hide(); 
+      }
+    }
+  });
+}); 
+</script>

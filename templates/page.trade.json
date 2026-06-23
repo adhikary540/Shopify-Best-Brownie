@@ -1,0 +1,289 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_e8VNBY": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_JhExrE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Corporate Gifts & Bulk Orders",
+            "heading_size": "h1"
+          }
+        },
+        "text_nL4WQK": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Whether you’re sending corporate brownie gifts, organising a special event, or looking to buy brownies in bulk or wholesale, we offer flexible solutions for businesses, trade, and celebrations across the UK — all with a focus on quality, presentation, and indulgent flavour.</p>"
+          }
+        },
+        "button_R3AcUJ": {
+          "type": "button",
+          "settings": {
+            "button_label": "CORPORATE",
+            "button_link": "shopify://pages/corporate-bulk-orders",
+            "button_style_secondary": false,
+            "button_label_2": "WHOLESALE",
+            "button_link_2": "shopify://pages/trade-wholesale",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_JhExrE",
+        "text_nL4WQK",
+        "button_R3AcUJ"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_A4qJfj": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_9mTMcy": {
+          "type": "caption",
+          "settings": {
+            "caption": "WHOLESALE",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_Wf8MWh": {
+          "type": "heading",
+          "settings": {
+            "heading": "Bulk Brownie Orders, Wholesale & Trade Supply",
+            "heading_size": "h2"
+          }
+        },
+        "text_wm7LQV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_4RCG8Q": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Big orders, handled beautifully.</p>"
+          }
+        },
+        "text_D6yc8N": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We supply brownies in bulk across the UK for all kinds of needs — whether you’re hosting a large event, planning a wedding, or want to stock our brownies in your shop or café.</p>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_Y6XN7H": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Bulk Brownie Orders (Events & Parties)</p>"
+          }
+        },
+        "text_fPCeWH": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Perfect for weddings, birthdays, baby showers, dessert tables, and party favours</li><li>Choose from our full range: brownie bars, brownie bites, or full boxes</li><li>Pricing based on quantity and packaging style</li></ul>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_FpqE9h": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Wholesale Brownies & White Label Supply</p>"
+          }
+        },
+        "text_MAkkDW": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>We supply brownies to independent retailers, delis, cafés, gift shops, and food subscription brands</li><li>Options include:</li><li>Best Brownie Co branded packaging</li><li>OEM/white label brownies for you to rebrand</li><li>Flexible pricing based on order size and delivery frequency</li><li>Reliable UK delivery, crafted in small batches</li></ul>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_wTk3a8": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Great for:</p>"
+          }
+        },
+        "text_6fbqkR": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Coffee shops • Farm shops • Online food retailers<br/>Event planners • Wedding suppliers • Subscription box brands</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_9mTMcy",
+        "heading_Wf8MWh",
+        "text_wm7LQV",
+        "highlight_text_4RCG8Q",
+        "text_D6yc8N",
+        "highlight_text_Y6XN7H",
+        "text_fPCeWH",
+        "highlight_text_FpqE9h",
+        "text_MAkkDW",
+        "highlight_text_wTk3a8",
+        "text_6fbqkR"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Image_10.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_gibPpT": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_6aYYnV": {
+          "type": "caption",
+          "settings": {
+            "caption": "collaboration",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_tkL8Ba": {
+          "type": "heading",
+          "settings": {
+            "heading": "Let’s Work Together",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_PUcMNq": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>We’re always excited to partner with brilliant businesses and passionate people — whether it’s a one-off order or a long-term wholesale brownie collaboration.</p>"
+          }
+        },
+        "text_49wbPd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Based near Oxford, we deliver across the UK.<br/>Email <a href=\"mailto:orders@bestbrownieco.com\" target=\"_blank\" title=\"mailto:orders@bestbrownieco.com\">orders@bestbrownieco.com</a> or use our quick enquiry form to get started.<br/>We’ll get back to you within 1 working day.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_6aYYnV",
+        "heading_tkL8Ba",
+        "highlight_text_PUcMNq",
+        "text_49wbPd"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Image_9.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_mTecd6": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_8TRaxU": {
+          "type": "caption",
+          "settings": {
+            "caption": "Bulk",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_jjEgbg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why Choose Best Brownie Co for Corporate & Bulk Orders?",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_Jji3az": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Reliable UK-wide delivery</p>"
+          }
+        },
+        "text_GyqEde": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Premium ingredients, always freshly baked</li><li>Beautiful packaging — branded or bespoke</li><li>Friendly, responsive service</li><li>Scalable solutions for all order sizes</li></ul>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_8TRaxU",
+        "heading_jjEgbg",
+        "highlight_text_Jji3az",
+        "text_GyqEde"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Image_10.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_e8VNBY",
+    "image_with_text_A4qJfj",
+    "image_with_text_gibPpT",
+    "image_with_text_mTecd6"
+  ]
+}

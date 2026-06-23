@@ -1,0 +1,80 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "image_9YCm7W": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/LOGO_brownie_footer.svg",
+            "image_width": 190,
+            "alignment": "center"
+          }
+        },
+        "link_list_eJejPf": {
+          "type": "link_list",
+          "settings": {
+            "heading": "About Us",
+            "menu": "about-us"
+          }
+        },
+        "link_list_PknyGX": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop & Gifts",
+            "menu": "shop-gifts"
+          }
+        },
+        "link_list_6WfbfU": {
+          "type": "link_list",
+          "settings": {
+            "heading": "ORDERS & HELP",
+            "menu": "orders-help"
+          }
+        },
+        "text_VNCayC": {
+          "type": "text",
+          "settings": {
+            "heading": "Join The Brownie Club - VIP Perks & Exclusive Treats",
+            "subtext": "<p>Be the first to indulge in limited-edition brownies, secret flavours, and VIP-only discounts. Sign up now for exclusive treats, early access, and special offers—just for you.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "image_9YCm7W",
+        "link_list_eJejPf",
+        "link_list_PknyGX",
+        "link_list_6WfbfU",
+        "text_VNCayC"
+      ],
+      "settings": {
+        "color_scheme": "scheme-5fa20820-1e5d-4ebf-8003-fe97be34044e",
+        "newsletter_enable": true,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": true,
+        "show_social": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": true,
+        "show_policy": false,
+        "margin_top": 0,
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

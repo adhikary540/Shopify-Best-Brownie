@@ -1,0 +1,275 @@
+ .container {
+    display: flex;
+}
+
+.sidebar {
+    width: 200px;
+    padding: 10px;
+}
+
+.tabs {
+    list-style: none;
+    padding: 0;
+}
+
+.tab {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #c18948;
+}
+
+.content {
+    flex: 1;
+    padding: 10px;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.accordion-header {
+    padding: 10px;
+    cursor: pointer;
+    margin: 5px 0;
+    position: relative; /* Position relative for the pseudo-element */
+}
+
+.accordion a:after {
+    content: "";
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-image: url(/cdn/shop/files/bac.png?v=1744380600);
+    background-size: cover;
+    margin-right: 3px;
+    float: right;
+    margin-top: 6px;
+}  
+
+.accordion-header.active::after {
+    transform: translateY(-50%) rotate(180deg); /* Rotate the arrow when active */
+}
+
+.accordion-content {
+    display: none;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+/* ================================================================================= */
+/* ============================faq====================================================*/
+
+.rich-text__text h1 a { font-size: 40px; line-height:60px !important;
+  
+  padding:0;
+  margin:0 !important;
+  color: #C18948;
+  font-family: Canela Light Trial; text-decoration: none; }
+
+
+.rich-text__text h1 {
+	font-size: 40px;
+	line-height: 40px !important;
+	padding: 0;
+	margin: 0px 0px 40px 0px !important;
+	color: #ecebe5;
+	font-family: Canela Light Trial;
+}
+
+
+.rich-text__text p a {
+	color: #c18948;
+	font-family: Calibre;
+	font-size: 20px;
+	font-weight: 400;
+	padding: 0;
+	margin: 20px 0px;
+	line-height: 30px;
+	text-decoration: none;
+}
+
+
+.rich-text__text p {
+	color: #ecebe5;
+	font-family: Calibre;
+	font-size: 20px;
+	font-weight: 400;
+	padding: 0;
+	margin: 20px 0;
+	line-height: 30px;
+}
+
+.page-width--narrow {
+	max-width: 100% !important;
+}
+
+.container {
+	padding: 0%;
+	
+}
+
+.faq-container .sidebar {
+	width: 34%;
+	padding: 0px;
+}
+
+
+.faq-container .content {
+	flex: 1;
+	padding: 0px 0px 0px 5%;
+}
+
+.faq-container .tabs { padding:0px; margin:0px; }
+
+.faq-container .tab {
+	padding: 10px;
+	cursor: pointer;
+	border: 2px solid #c18948;
+	border-radius: 10px;
+	margin: 0px 0px 7px 0px;
+	color: #c18948;
+	font-family: Calibre;
+	font-size: 20px;
+}
+
+.faq-container .tab:hover {
+    background: #c18948;
+	color: #27151b; 
+}
+
+.faq-container .tab.active {
+	background: #c18948;
+	color: #27151B !important;
+}
+
+.tab-content h1 {
+	font-size: 28px;
+	line-height: 38px !important;
+	padding: 0;
+	margin: 0px 0px 25px 0px;
+	color: #c18948;
+	font-family: Canela Light Trial;
+	text-decoration: none;
+	text-decoration-thickness: auto;
+}
+
+.accordion a:first-child {
+	border-top: 1px solid #C18948;
+}
+
+.accordion a:before {
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 18px;
+    background-image: url(/cdn/shop/files/aa.png);
+    background-size: cover;
+    margin-right: 25px;
+}
+
+.accordion a:after {
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 18px;
+    background-image: url(/cdn/shop/files/bac.png?v=1744380600);
+    background-size: cover;
+    margin-right: 3px;
+    float: right;
+}  
+
+.accordion a {
+	font-size: 18px;
+	color: #ECEBE5;
+	text-align: left;
+	padding: 15px 10px;
+	border-bottom: 1px solid #C18948;
+	width: 100%;
+	float: left;
+	text-decoration: none;
+    font-family: Calibre;
+    position:relative;
+}
+
+
+.accordion a:hover { background:#512836; } 
+
+/* ============================faq====================================================*/
+
+
+/* Tablet desktop :768px. */
+@media (min-width: 768px) and (max-width: 991px) { 
+
+.page-width--narrow {
+    padding: 0px !important;
+
+}
+
+  .container {
+	padding: 0% 5% !important;
+}
+
+.faq-container .sidebar {
+	width: 40%;
+	
+}
+
+.faq-container .content {
+	flex: 1;
+	padding: 0 0 0 2%;
+}
+
+ .faq-container .tab { font-size: 14px; } 
+
+}
+
+
+
+
+
+
+
+/* Tablet desktop :320px. */
+@media (min-width: 320px) and (max-width: 767px) { 
+
+.container {
+	padding: 0;
+}
+
+.container.faq-container {
+	flex-wrap: wrap;
+}
+
+.faq-container .sidebar {
+	width: 100%;
+	padding: 10px;
+}
+ 
+.faq-container .content { width: 100%; }
+
+
+
+  
+}
+
+
+ .faq .rich-text__blocks {
+    max-width: 80%;
+  }
+
+
+
+.faq .custom-two-grid-left-right {
+	width: 100%;
+	display: flex;
+	gap: 50px;
+	justify-content: space-between;
+}
+

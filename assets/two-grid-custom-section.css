@@ -1,0 +1,557 @@
+.two-grid-custom .image-with-text .grid {
+  margin-bottom: 0;
+}
+
+.two-grid-custom .image-with-text .grid__item {
+  position: relative;
+}
+
+@media screen and (min-width: 750px) {
+  .two-grid-custom .image-with-text__grid--reverse {
+    flex-direction: row-reverse;
+  }
+}
+
+.two-grid-custom .image-with-text__media {
+  min-height: 100%;
+  overflow: visible;
+  border-top: 1px solid #C18948;
+  border-radius: 20px 0px 0px 20px !important;
+  border-left: 1px solid #C18948;
+  border-bottom: 1px solid #C18948;
+}
+
+.two-grid-custom .image-with-text__media--small {
+  height: 19.4rem;
+}
+
+.two-grid-custom .image-with-text__media--medium {
+  height: 29.6rem;
+}
+
+.two-grid-custom .image-with-text__media--large {
+  height: 43.5rem;
+}
+
+@media screen and (min-width: 750px) {
+  .two-grid-custom .image-with-text__media--small {
+    height: 31.4rem;
+  }
+
+  .two-grid-custom .image-with-text__media--medium {
+    height: 46rem;
+  }
+
+  .two-grid-custom .image-with-text__media--large {
+    height: 69.5rem;
+  }
+}
+
+.two-grid-custom .image-with-text__media--placeholder {
+  position: relative;
+  overflow: hidden;
+}
+
+.two-grid-custom .image-with-text__media--placeholder:after {
+  content: '';
+  position: absolute;
+  background: rgba(var(--color-foreground), 0.04);
+}
+
+.two-grid-custom .image-with-text__media--placeholder.image-with-text__media--adapt {
+  height: 20rem;
+}
+
+@media screen and (min-width: 750px) {
+  .two-grid-custom .image-with-text__media--placeholder.image-with-text__media--adapt {
+    height: 30rem;
+  }
+}
+
+.two-grid-custom .image-with-text__media--placeholder > svg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+.two-grid-custom .image-with-text__media--placeholder:is(.animate--ambient, .animate--zoom-in) > .svg-wrapper {
+  top: 0;
+  left: 0;
+  transform: translate(0);
+}
+
+.two-grid-custom .image-with-text__content {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+  align-self: center;
+  padding: 4rem calc(4rem / var(--font-body-scale)) 5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.two-grid-custom .image-with-text .grid__item::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.two-grid-custom .image-with-text:not(.image-with-text--overlap) .image-with-text__media-item:after {
+  border-radius: var(--media-radius);
+  box-shadow: var(--media-shadow-horizontal-offset) var(--media-shadow-vertical-offset) var(--media-shadow-blur-radius)
+    rgba(var(--color-shadow), var(--media-shadow-opacity));
+}
+
+.two-grid-custom .image-with-text:not(.image-with-text--overlap) .image-with-text__text-item:after {
+  border-radius: var(--text-boxes-radius);
+  box-shadow: var(--text-boxes-shadow-horizontal-offset) var(--text-boxes-shadow-vertical-offset)
+    var(--text-boxes-shadow-blur-radius) rgba(var(--color-shadow), var(--text-boxes-shadow-opacity));
+}
+
+.two-grid-custom .image-with-text .image-with-text__media-item > * {
+  border-radius: var(--media-radius);
+  overflow: hidden;
+  box-shadow: var(--media-shadow-horizontal-offset) var(--media-shadow-vertical-offset) var(--media-shadow-blur-radius)
+    rgba(var(--color-shadow), var(--media-shadow-opacity));
+}
+
+.two-grid-custom .image-with-text .global-media-settings {
+  overflow: hidden !important;
+}
+
+.two-grid-custom .image-with-text .image-with-text__text-item > * {
+  border-radius: var(--text-boxes-radius);
+  overflow: hidden;
+  box-shadow: var(--text-boxes-shadow-horizontal-offset) var(--text-boxes-shadow-vertical-offset)
+    var(--text-boxes-shadow-blur-radius) rgba(var(--color-shadow), var(--text-boxes-shadow-opacity));
+}
+
+.two-grid-custom .image-with-text:not(.image-with-text--overlap) .image-with-text__media-item > *,
+.two-grid-custom .image-with-text:not(.image-with-text--overlap) .image-with-text__text-item > * {
+  box-shadow: none;
+}
+
+@media screen and (max-width: 749px) {
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap) .image-with-text__media-item:after,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap) .grid__item .image-with-text__media,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap) .image-with-text__media img,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap) .image-with-text__media .placeholder-svg {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+  }
+
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap) .image-with-text__text-item:after,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap) .grid__item .image-with-text__content {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+  }
+
+  .two-grid-custom .image-with-text.collapse-borders:not(.image-with-text--overlap) .image-with-text__content {
+    border-top: 0;
+  }
+}
+
+.two-grid-custom .image-with-text__content--mobile-right > * {
+  align-self: flex-end;
+  text-align: right;
+}
+
+.two-grid-custom .image-with-text__content--mobile-center > * {
+  align-self: center;
+  text-align: center;
+}
+
+.two-grid-custom .image-with-text--overlap .image-with-text__content {
+  width: 90%;
+  margin: -3rem auto 0;
+}
+
+@media screen and (min-width: 750px) {
+  .two-grid-custom .image-with-text__grid--reverse .image-with-text__content {
+    margin-left: auto;
+  }
+
+  .two-grid-custom .image-with-text__content--bottom {
+    justify-content: flex-end;
+    align-self: flex-end;
+  }
+
+  .two-grid-custom .image-with-text__content--top {
+    justify-content: flex-start;
+    align-self: flex-start;
+  }
+
+  .two-grid-custom .image-with-text__content--desktop-right > * {
+    align-self: flex-end;
+    text-align: right;
+  }
+
+  .two-grid-custom .image-with-text__content--desktop-left > * {
+    align-self: flex-start;
+    text-align: left;
+  }
+
+  .two-grid-custom .image-with-text__content--desktop-center > * {
+    align-self: center;
+    text-align: center;
+  }
+
+  .two-grid-custom .image-with-text--overlap .image-with-text__text-item {
+    display: flex;
+    padding: 3rem 0;
+  }
+
+  .two-grid-custom .image-with-text--overlap .image-with-text__content {
+    height: auto;
+    width: calc(100% + 4rem);
+    min-width: calc(100% + 4rem);
+    margin-top: 0;
+    margin-left: -4rem;
+  }
+
+  .two-grid-custom .image-with-text--overlap .image-with-text__grid--reverse .image-with-text__content {
+    margin-left: 0;
+    margin-right: -4rem;
+  }
+
+  .two-grid-custom .image-with-text--overlap .image-with-text__grid--reverse .image-with-text__text-item {
+    justify-content: flex-end;
+  }
+
+  .two-grid-custom .image-with-text--overlap .image-with-text__media-item--top {
+    align-self: flex-start;
+  }
+
+  .two-grid-custom .image-with-text--overlap .image-with-text__media-item--middle {
+    align-self: center;
+  }
+
+  .two-grid-custom .image-with-text--overlap .image-with-text__media-item--bottom {
+    align-self: flex-end;
+  }
+
+  .two-grid-custom .image-with-text__media-item--small,
+  .two-grid-custom .image-with-text__media-item--large + .image-with-text__text-item {
+    flex-grow: 0;
+  }
+
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .grid:not(.image-with-text__grid--reverse)
+    .image-with-text__media-item:after,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .grid:not(.image-with-text__grid--reverse)
+    .image-with-text__media,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .grid:not(.image-with-text__grid--reverse)
+    .image-with-text__media
+    img,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .grid:not(.image-with-text__grid--reverse)
+    .image-with-text__media
+    .placeholder-svg,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .image-with-text__grid--reverse
+    .image-with-text__text-item:after,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .image-with-text__grid--reverse
+    .image-with-text__content,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .image-with-text__grid--reverse
+    .image-with-text__content:after {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .grid:not(.image-with-text__grid--reverse)
+    .image-with-text__text-item:after,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .grid:not(.image-with-text__grid--reverse)
+    .image-with-text__content,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .grid:not(.image-with-text__grid--reverse)
+    .image-with-text__content:after,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .image-with-text__grid--reverse
+    .image-with-text__media-item:after,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .image-with-text__grid--reverse
+    .image-with-text__media,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .image-with-text__grid--reverse
+    .image-with-text__media
+    img,
+  .two-grid-custom .image-with-text.collapse-corners:not(.image-with-text--overlap)
+    .image-with-text__grid--reverse
+    .image-with-text__media
+    .placeholder-svg {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+  }
+
+  .two-grid-custom .image-with-text.collapse-borders:not(.image-with-text--overlap)
+    .grid:not(.image-with-text__grid--reverse)
+    .image-with-text__content {
+    border-left: 0;
+  }
+
+  .two-grid-custom .image-with-text.collapse-borders:not(.image-with-text--overlap)
+    .image-with-text__grid--reverse
+    .image-with-text__content {
+    border-right: 0;
+  }
+}
+
+.two-grid-custom .image-with-text:not(.collapse-corners, .image-with-text--overlap) .image-with-text__media-item {
+  z-index: 2;
+}
+
+/* Needed for gradient continuity with or without animation so that transparent PNG images come up as we would expect */
+.two-grid-custom .image-with-text.image-with-text--overlap .backround-transparent,
+.two-grid-custom .image-with-text:not(.image-with-text--overlap) .background-transparent {
+  background: transparent;
+}
+
+/* Needed for gradient continuity with or without animation, the transform scopes the gradient to its container which happens already when animation are turned on */
+.two-grid-custom .image-with-text .gradient {
+  transform: perspective(0);
+}
+
+.two-grid-custom .image-with-text__content {
+  border-radius: var(--text-boxes-radius);
+  box-shadow: var(--text-boxes-shadow-horizontal-offset) var(--text-boxes-shadow-vertical-offset)
+    var(--text-boxes-shadow-blur-radius) rgba(var(--color-shadow), var(--text-boxes-shadow-opacity));
+  word-break: break-word;
+}
+
+@media screen and (min-width: 990px) {
+  .two-grid-custom .image-with-text__content {
+    padding: 6rem 7rem 7rem;
+  }
+}
+
+.two-grid-custom .image-with-text__content > * + * {
+  margin-top: 2rem;
+}
+
+.two-grid-custom .image-with-text__content > .image-with-text__text:empty ~ a {
+  margin-top: 2rem;
+}
+
+.two-grid-custom .image-with-text__content > :first-child:is(.image-with-text__heading),
+.two-grid-custom .image-with-text__text--caption + .image-with-text__heading,
+.two-grid-custom .image-with-text__text--caption:first-child {
+  margin-top: 0;
+}
+
+.two-grid-custom .image-with-text__content :last-child:is(.image-with-text__heading),
+.two-grid-custom .image-with-text__text--caption {
+  margin-bottom: 0;
+}
+
+.two-grid-custom .image-with-text__content .button + .image-with-text__text {
+  margin-top: 2rem;
+}
+
+.two-grid-custom .image-with-text__content .image-with-text__text + .button {
+  margin-top: 3rem;
+}
+
+.two-grid-custom .image-with-text__heading {
+  margin-bottom: 0;
+}
+
+.two-grid-custom .image-with-text__text p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+@media screen and (max-width: 749px) {
+  .two-grid-custom .collapse-padding .image-with-text__grid .image-with-text__content {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media screen and (min-width: 750px) {
+  .two-grid-custom .collapse-padding
+    .image-with-text__grid:not(.image-with-text__grid--reverse)
+    .image-with-text__content:not(.image-with-text__content--desktop-center) {
+    padding-right: 0;
+  }
+
+  .two-grid-custom .collapse-padding
+    .image-with-text__grid--reverse
+    .image-with-text__content:not(.image-with-text__content--desktop-center) {
+    padding-left: 0;
+  }
+}
+
+/* check for flexbox gap in older Safari versions */
+@supports not (inset: 10px) {
+  .two-grid-custom .image-with-text .grid {
+    margin-left: 0;
+  }
+}
+
+/*
+  Multirow
+  note: consider removing from this stylesheet if multirow-specific styles increase signficantly
+*/
+.two-grid-custom .multirow__inner {
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--grid-mobile-vertical-spacing);
+}
+
+@media screen and (min-width: 750px) {
+  .two-grid-custom .multirow__inner {
+    row-gap: var(--grid-desktop-vertical-spacing);
+  }
+}
+
+
+/*=======================*/
+/*=======================*/
+
+.two-grid-custom .image-with-text__text-item {
+	/* border: 2px solid #C18948; */
+	border-radius: 20px;
+	padding: 0;
+	overflow: hidden;
+	height: 265px;
+	margin-bottom: 0;
+}
+
+.two-grid-custom .image-with-text__media {
+  padding: 30px 30px;
+  width: 60%;
+}
+
+
+.two-grid-custom .image-with-text__media h2.image-with-text__heading {
+    color: #c18948;
+    font-size: 28px !important;
+    font-family: Canela;
+    font-weight: 600;
+    line-height: 38px !important;
+    padding: 0;
+    margin: 0 0 15px!important;
+    width: 90%;
+} 
+
+.two-grid-custom .image-with-text__text p {
+  font-size: 16px;
+  color: #ecebe5;
+  font-weight: 400;
+  line-height: 22px;
+  padding:0 !important;
+  margin:10px 0 22px 0px !important;
+  font-family: Calibre;  
+} 
+
+
+.two-grid-custom .btn-view-gift {
+  background: #C18948 !important;
+  border: none !important;
+  border-radius: 10px !important;
+  color: #27151B !important;
+  font-size: 16px !important;
+  width: 90% !important;
+  text-align: left !important;
+  justify-content: space-between !important;
+}
+
+.two-grid-custom .btn-view-gift:hover { background: #fff !important; }
+
+.two-grid-custom .two-grid-first-image {
+  width: 40%;
+  height: 267px;
+}
+
+.two-grid-custom .two-grid-first-image img { width: 100%;
+  height: 100%; object-fit: cover; }
+
+
+.two-grid-custom .two-grid-second-image  {
+  width: 40%;
+  height: 267px;
+}
+
+.two-grid-custom .two-grid-second-image img { width: 100%;
+  height: 100%; object-fit: cover; }
+
+
+
+
+/*=======================*/
+/*=======================*/
+
+/* Tablet desktop :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+
+
+.two-grid-custom .accordion a { font-size: 12px;  }
+
+.two-grid-custom .image-with-text__text-item {  height: 320px; }
+
+.two-grid-custom .two-grid-first-image {
+  width: 40%;
+  height: 320px;
+}
+
+ .two-grid-custom .two-grid-second-image {
+  width: 40%;
+  height: 320px;
+} 
+
+.two-grid-custom .image-with-text__media h2.image-with-text__heading { }
+
+  .two-grid-custom .button, .shopify-challenge__button, .two-grid-custom .customer button { padding: 0 1rem; }
+  .two-grid-custom .btn-view-gift { width: 100%; }
+  
+}
+
+
+
+/* Tablet desktop :320px. */
+@media (min-width: 320px) and (max-width: 767px) { 
+
+
+.two-grid-custom .image-with-text__text-item.grid__item.custom-gift-select-text-left {
+  width: 100%;
+  display: block;
+  flex-wrap: wrap !important;
+  flex: unset;
+}
+
+
+.two-grid-custom .grid__item { max-width: calc(100% - var(--grid-mobile-horizontal-spacing) / 2); } 
+
+
+
+.two-grid-custom .image-with-text__media {
+  padding: 20px;
+  width: 100%;
+}
+
+.two-grid-custom .image-with-text {
+  padding: 0px 15px;
+}
+
+.two-grid-custom .image-with-text__text-item { margin-bottom: 0px; }  
+  
+
+
+  }
+ 

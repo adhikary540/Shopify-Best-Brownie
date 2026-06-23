@@ -1,0 +1,333 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+table.table {
+    width: 1000px;
+    margin: 0 auto; 
+}
+
+.trading-table .container {
+  width: 100%;
+  min-width: 1000px; 
+  box-sizing: border-box;
+  gap: 48px;
+}
+.trading-table .info,
+/* .trading-table .table-container {
+  flex: 1;
+  box-sizing: border-box;
+} */
+.info {
+  max-width: 1000px;
+  position: relative;
+  margin: 0 auto; 
+}
+.info img,
+.info .house-bottom {
+  width: 100%;
+  max-width: 298px !important;
+  border: 0px !important;
+  position: absolute;
+  bottom: 0;
+}
+.info h2 {
+  line-height: 40px;
+  margin-top: 0px;
+  margin-bottom: 30px;
+  text-align:center;
+}
+.info h2 span {
+  color: #fff;
+}
+.info p {
+  font-size: 18px;
+   margin-top:0px;
+  line-height:24px;
+  margin-bottom:30px;
+}
+.trading-table .table-container {
+  width:1000px;
+  margin: auto; 
+}
+.trading-table .table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top:0px;
+}
+.trading-table .table th,
+.trading-table .table td {
+  padding: 10px 0px;
+  border-bottom: 1px solid #fff;
+  text-align: center;
+}
+.trading-table .table thead tr th:first-child {
+  text-align: left;
+}
+.trading-table .table th {
+  color: #fff;
+  font-size: 24px;
+  padding-top:0px;
+}
+.trading-table .table td {
+  font-size: 18px;
+
+}
+.trading-table .table .check {
+  color: #FFBB00;
+  font-size: 20px;   
+}
+.trading-table .table .check>span{
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+}
+.trading-table .table .check svg {
+    width: 40px;
+    height: 40px;
+}
+.trading-table .table .check span.required {
+    position: absolute;
+    font-size: 30px;
+    right: -3px;
+    top: 0;
+}
+.trading-table .table tbody tr td:first-child {
+  text-align: left;
+}
+.trading-table .table tbody td.border-0,
+.trading-table .table th{
+  border-bottom:0px
+}
+
+.trading-table .table tbody tr td.heading {
+    font-size: 24px !important;
+    color: #fff;
+}  
+
+@media(max-width:989px){  
+    .trading-table .info, .trading-table .table-container{
+      min-height:580px;
+      max-width:100%;
+    }  
+    .trading-table .table th,
+    .trading-table .table tbody tr td.heading{
+      font-size:20px !important;
+      white-space: nowrap;
+    }
+}
+
+  @media(max-width:575px){    
+    p, .trading-table .table td,
+    .multicolumn-layout ul li,
+    .footer-block_heading_wrapper p {
+         font-size: 14px !important;
+      }
+  }
+
+  .trading-table .pink-gradient {
+      background-size: cover;
+      background-position: center center;
+      border-radius: 10px;
+      padding: 60px;
+    } 
+
+
+
+/* Tablet desktop :320px. */
+@media (min-width: 320px) and (max-width: 767px) {
+
+
+.trading-table .container {
+  width: 100%;
+  min-width: 100%;
+  
+  
+}
+
+.info-table .info h2 { margin-bottom: 20px; line-height: 20px; font-size: 26px;  }
+
+
+
+.trading-table .info, .trading-table .table-container {
+  min-height: auto;
+  
+}
+
+.table-container { overflow-x: auto; }
+
+.image-with-text__content { padding: 10px 0px; }
+
+
+
+
+  
+}
+
+  
+  
+{%- endstyle -%} 
+
+<div class="color-{{ section.settings.color_scheme }} gradient trading-table">
+    <div class="page-width section-{{ section.id }}-padding" >
+        <div class="container">
+           <div class="info-table">
+            <div class="table-container">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>{{ section.settings.title_one }}</th>
+                            <th>{{ section.settings.title_two }}</th>
+                            <th>{{ section.settings.title_three }}</th>
+                            <th>{{ section.settings.title_four }}</th>
+                            <th>{{ section.settings.title_five }}</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                      {%- for block in section.blocks -%}
+                          <tr>
+                            <td class="class-td">{{ block.settings.content-one }}</td>
+                            <td class="class-td">{{ block.settings.content-two }}</td>
+                            <td class="class-td">{{ block.settings.content-three }}</td>
+                            <td class="class-td">{{ block.settings.content-four }}</td>
+                            <td class="class-td">{{ block.settings.content-five }}</td>
+                          </tr>
+                      {%- endfor -%}
+                    </tbody>
+                </table>
+            </div>
+          </div>
+        </div>
+    </div>
+</div> 
+
+{% schema %}
+{
+  "name": "FAQ Answer Table",
+  "class": "section",
+  "tag": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    },
+    {
+      "type": "text",
+      "id": "title_one",
+      "label": "Table Heading First",
+      "default": "Storage Method"
+    },
+     {
+      "type": "text",
+      "id": "title_two",
+      "label": "Table Heading Second",
+      "default": "Best For"
+    },
+     {
+      "type": "text",
+      "id": "title_three",
+      "label": "Table Heading Third",
+      "default": "How Long?"
+    },
+     {
+      "type": "text",
+      "id": "title_four",
+      "label": "Table Heading Four",
+      "default": "How to Store"
+    },
+     {
+      "type": "text",
+      "id": "title_five",
+      "label": "Table Heading Five",
+      "default": "Best Way to Enjoy"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "ROW",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "content-one",
+          "label": "Content One",
+          "default": "<p>Room Temperature</p>"
+        },
+        {
+          "type": "richtext",
+          "id": "content-two",
+          "label": "Content Two",
+          "default": "<p>Immediate enjoyment</p>"
+        },
+        {
+          "type": "richtext",
+          "id": "content-three",
+          "label": "Content Three",
+          "default": "<p>Up to 5 days</p>"
+        },
+        {
+          "type": "richtext",
+          "id": "content-four",
+          "label": "Content Four",
+          "default": "<p>Store in an airtight container in a cool, dry place, away from direct sunlight.</p>"
+        },
+        {
+          "type": "richtext",
+          "id": "content-five",
+          "label": "Content Five",
+          "default": "<p>Soft, gooey, and ready to eat. Best for that freshly baked texture.</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "FAQ Answer Table",
+      "blocks": [
+        {
+          "type": "column"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

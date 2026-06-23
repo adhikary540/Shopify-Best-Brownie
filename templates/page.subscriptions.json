@@ -1,0 +1,88 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_T6bbC3": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_HWbMeH": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Ultimate Brownie  Subscription Box",
+            "heading_size": "h1"
+          }
+        },
+        "highlight_text_TMp3xW": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Brownies, delivered. Again, and again, and again.<br/><br/>A monthly brownie subscription made for indulgence Whether you’ve got a firm favourite you crave on repeat, love a little surprise in your postbox, or want to treat someone special to something gooey and gorgeous, our brownie subscription boxes are here to make your chocolate life just a little bit better.</p>"
+          }
+        },
+        "text_iXXdey": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Choose from our selection of handcrafted subscription brownie boxes, filled with our best-selling flavours, limited-edition specials, and chocolate-dipped treats.</p><p></p><ul><li>Set your delivery schedule – monthly, bi-weekly or just occasionally</li><li>Choose whether to pay each time, or pre-pay for a discount</li><li>Pause, skip or cancel at any time – no questions, no fuss</li><li>Each box comes with a tasting card, and sometimes a little freebie – just because</li></ul><p>All of our brownies are baked fresh, wrapped by hand, and delivered straight to your door anywhere in the UK. Looking for a gift? Our subscriptions make the perfect present for chocolate lovers – and yes, you can add a note. <br/><br/><strong>Looking for a gift?</strong><br/>You’ll find all our brownie subscriptions and other brownie gifts in the Gifting section.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_HWbMeH",
+        "highlight_text_TMp3xW",
+        "text_iXXdey"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Row_3.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_list_occassion_kGn4UN": {
+      "type": "collection-list-occassion",
+      "name": "t:sections.collection-list-occ.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_T6bbC3",
+    "collection_list_occassion_kGn4UN"
+  ]
+}

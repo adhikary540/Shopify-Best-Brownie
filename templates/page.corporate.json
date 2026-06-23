@@ -1,0 +1,378 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_BaxecK": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_BndwVH": {
+          "type": "heading",
+          "settings": {
+            "heading": "Corporate Gifts & Bulk Orders",
+            "heading_size": "h1"
+          }
+        },
+        "text_REbmJH": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Whether you’re sending corporate brownie gifts, organising a special event, or looking to buy brownies in bulk or wholesale, we offer flexible solutions for businesses, trade, and celebrations across the UK — all with a focus on quality, presentation, and indulgent flavour.</p>"
+          }
+        },
+        "button_WMpG4C": {
+          "type": "button",
+          "settings": {
+            "button_label": "CORPORATE",
+            "button_link": "shopify://pages/corporate-bulk-orders",
+            "button_style_secondary": false,
+            "button_label_2": "WHOLESALE",
+            "button_link_2": "shopify://pages/trade-wholesale",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_BndwVH",
+        "text_REbmJH",
+        "button_WMpG4C"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 70,
+        "padding_bottom": 60
+      }
+    },
+    "image_with_text_D4GDh6": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_TtNKnp": {
+          "type": "caption",
+          "settings": {
+            "caption": "corporate",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_4NqcPf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Corporate Brownie Gifts – Branded & Bespoke",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_WVDjcr": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Make your brand memorable - one brownie at a time.</p>"
+          }
+        },
+        "text_HPaL9H": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our corporate gifting service makes it easy to send beautifully presented, handcrafted brownies to clients, teams, or event guests. Ideal for gifting, onboarding, thank-you gestures, and more.</p>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_yFBFji": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Option 1: Lightly Branded Corporate Brownie Boxes</p>"
+          }
+        },
+        "text_EDYteA": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Our signature brownies in Best Brownie Co packaging</li><li>Add your company logo, a custom insert, or a printed message</li><li>Perfect for staff gifts, client thank yous, branded giveaways, and team celebrations</li></ul>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_cdTFga": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Option 2: Fully Bespoke Brownie Gifting (Custom Packaging)</p>"
+          }
+        },
+        "text_zBhGCz": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Work with our in-house designer to create custom-branded brownie boxes</li><li>Choose your own packaging design, inserts, and flavours</li><li>Ideal for PR drops, brand launches, corporate gifting events, and personalised experiences</li></ul><p></p><ul><li>UK-wide delivery</li><li>Minimum order: just 10 boxes</li><li>Volume discounts available</li></ul>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_HCVEta": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Ideal for:</p>"
+          }
+        },
+        "text_HwNezX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Corporate gifts • Employee rewards • Christmas brownie boxes<br/>Brand activations • Virtual event treats • Client onboarding</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_TtNKnp",
+        "heading_4NqcPf",
+        "highlight_text_WVDjcr",
+        "text_HPaL9H",
+        "highlight_text_yFBFji",
+        "text_EDYteA",
+        "highlight_text_cdTFga",
+        "text_zBhGCz",
+        "highlight_text_HCVEta",
+        "text_HwNezX"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_9.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_PXchdQ": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_9wLgP4": {
+          "type": "caption",
+          "settings": {
+            "caption": "Wholesale",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_bV4Rww": {
+          "type": "heading",
+          "settings": {
+            "heading": "Bulk Brownie Orders, Wholesale & Trade Supply",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_mDB9Mg": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Big orders, handled beautifully.</p>"
+          }
+        },
+        "text_XXqyfV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We supply brownies in bulk across the UK for all kinds of needs — whether you’re hosting a large event, planning a wedding, or want to stock our brownies in your shop or café.</p>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_zt7PDF": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Bulk Brownie Orders (Events & Parties)</p>"
+          }
+        },
+        "text_HEcipE": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Perfect for weddings, birthdays, baby showers, dessert tables, and party favours</li><li>Choose from our full range: brownie bars, brownie bites, or full boxes</li><li>Pricing based on quantity and packaging style</li></ul>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_Ya4VmD": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Wholesale Brownies & White Label Supply</p>"
+          }
+        },
+        "text_D79TwD": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>We supply brownies to independent retailers, delis, cafés, gift shops, and food subscription brands</li><li>Options include:</li><li>Best Brownie Co branded packaging</li><li>OEM/white label brownies for you to rebrand</li><li>Flexible pricing based on order size and delivery frequency</li><li>Reliable UK delivery, crafted in small batches</li></ul>",
+            "text_style": "body"
+          }
+        },
+        "highlight_text_LaUErq": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Great for:</p>"
+          }
+        },
+        "text_xUUcQL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Coffee shops • Farm shops • Online food retailers<br/>Event planners • Wedding suppliers • Subscription box brands</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_9wLgP4",
+        "heading_bV4Rww",
+        "highlight_text_mDB9Mg",
+        "text_XXqyfV",
+        "highlight_text_zt7PDF",
+        "text_HEcipE",
+        "highlight_text_Ya4VmD",
+        "text_D79TwD",
+        "highlight_text_LaUErq",
+        "text_xUUcQL"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Image_10.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_39Vazz": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_pN9hBL": {
+          "type": "caption",
+          "settings": {
+            "caption": "collaboration",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_dh3c98": {
+          "type": "heading",
+          "settings": {
+            "heading": "Let’s Work Together",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_tTbCgX": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>We’re always excited to partner with brilliant businesses and passionate people — whether it’s a one-off order or a long-term wholesale brownie collaboration.</p>"
+          }
+        },
+        "text_CbMprc": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Based near Oxford, we deliver across the UK.<br/>Email <a href=\"mailto:orders@bestbrownieco.com\" target=\"_blank\" title=\"mailto:orders@bestbrownieco.com\">orders@bestbrownieco.com</a> or use our quick enquiry form to get started.<br/>We’ll get back to you within 1 working day.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_pN9hBL",
+        "heading_dh3c98",
+        "highlight_text_tTbCgX",
+        "text_CbMprc"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_9.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_aUe4Lm": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_BjkeCq": {
+          "type": "caption",
+          "settings": {
+            "caption": "Bulk",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_fMVjEC": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why Choose Best Brownie Co for Corporate & Bulk Orders?",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_BJ8zYh": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>Reliable UK-wide delivery</p>"
+          }
+        },
+        "text_eX9rbG": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Premium ingredients, always freshly baked</li><li>Beautiful packaging — branded or bespoke</li><li>Friendly, responsive service</li><li>Scalable solutions for all order sizes</li></ul>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_BjkeCq",
+        "heading_fMVjEC",
+        "highlight_text_BJ8zYh",
+        "text_eX9rbG"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_10.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_BaxecK",
+    "image_with_text_D4GDh6",
+    "image_with_text_PXchdQ",
+    "image_with_text_39Vazz",
+    "image_with_text_aUe4Lm"
+  ]
+}

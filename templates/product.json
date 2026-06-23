@@ -1,0 +1,186 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "icon_with_text_gbNakV": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/a.png",
+            "heading_1": "{{ product.metafields.custom.product_icon1_text.value }}",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/b.png",
+            "heading_2": "{{ product.metafields.custom.product_icon2_text.value }}",
+            "icon_3": "truck",
+            "image_3": "shopify://shop_images/c.png",
+            "heading_3": "{{ product.metafields.custom.product_icon3_text.value }}"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "judge_me_reviews_preview_badge_tVfPE3": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "collapsible_tab_DiDrMg": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "{{ product.metafields.custom.collapsible_heading1.value }}",
+            "icon": "question_mark",
+            "content": "<p>{{ product.metafields.custom.collapsible_content1 | metafield_tag }}</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_Uiykmt": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "{{ product.metafields.custom.collapsible_heading2.value }}",
+            "icon": "box",
+            "content": "<p>{{ product.metafields.custom.collapsible_content2 | metafield_tag }}</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_dDmFb7": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "{{ product.metafields.custom.collapsible_heading3.value }}",
+            "icon": "truck",
+            "content": "<p>{{ product.metafields.custom.collapsible_content3 | metafield_tag }}</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "icon_with_text_gbNakV",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "judge_me_reviews_preview_badge_tVfPE3",
+        "description",
+        "collapsible_tab_DiDrMg",
+        "collapsible_tab_Uiykmt",
+        "collapsible_tab_dDmFb7"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-8d9a7ad4-dee0-4dd8-ae28-2673e46aaadb",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 20
+      }
+    },
+    "product_custom_section_bRrqXN": {
+      "type": "product-custom-section",
+      "blocks": {
+        "heading_CFLB3q": {
+          "type": "heading",
+          "settings": {
+            "heading": "{{ product.metafields.custom.gift_product_heading.value }}",
+            "heading_size": "h2"
+          }
+        },
+        "text_xaMc9B": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ product.metafields.custom.gift_product_details | metafield_tag }}</p>",
+            "text_style": "body"
+          }
+        },
+        "button_xayXzn": {
+          "type": "button",
+          "settings": {
+            "button_label": "{{ product.metafields.custom.gift_product_button_label.value }}",
+            "button_link": "{{ product.metafields.custom.gift_product_button_link.value }}",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_CFLB3q",
+        "text_xaMc9B",
+        "button_xayXzn"
+      ],
+      "settings": {
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "review-title": "Reviews",
+        "review-snippet": "<div class='jdgm-carousel-wrapper'> \n                  {% assign jm_metafields = shop.metafields.judgeme %} \n                  <div class='jdgm-carousel-title-and-link'> \n                    <span class='jdgm-all-reviews-rating-wrapper' href='javascript:void(0)'> \n                      <span style='display:block' data-score='{{ jm_metafields.all_reviews_rating }}' class='jdgm-all-reviews-rating' aria-label='{{ jm_metafields.all_reviews_rating }} stars' tabindex='0' role='img'></span> \n                      <span style='display: block' class='jdgm-carousel-number-of-reviews' data-number-of-reviews='{{ jm_metafields.all_reviews_count }}'> \n              from {{ shop.metafields.judgeme.all_reviews_count }} reviews \n                      </span> \n                    </span> \n                  </div> \n                  {{ jm_metafields.featured_carousel }} \n                </div>",
+        "gift-image": "{{ product.metafields.custom.gift_product_image.value }}",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Temptation awaits...",
+        "heading_size": "h1",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "1",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_custom_section_bRrqXN",
+    "related-products"
+  ]
+}

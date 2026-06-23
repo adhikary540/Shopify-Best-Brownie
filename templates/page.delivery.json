@@ -1,0 +1,260 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_LT7Lw7": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_hz8icw": {
+          "type": "caption",
+          "settings": {
+            "caption": "deliveries",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_74e6Wd": {
+          "type": "heading",
+          "settings": {
+            "heading": "It’s a priority your brownies are delivered on time",
+            "heading_size": "h1"
+          }
+        },
+        "highlight_text_NK3wrm": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>We believe freshly baked brownies should be enjoyed at their best - rich, gooey, and full of deep chocolate flavour. That’s why we follow a fresh-bake approach, ensuring every batch is crafted and delivered with care.</p>"
+          }
+        },
+        "text_LxfgPK": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Baked fresh in small batches to preserve flavour, texture, and quality.</li><li>Chilled briefly after baking to enhance texture and allow for precise cutting, ensuring each brownie is as perfect as the last.</li><li>Fast, reliable delivery - so you receive them in their freshest, most indulgent state.</li></ul><p>Every bite is designed to be chewy on the edges, fudgy in the centre, and bursting with real chocolate flavour -exactly as a brownie should be. No deep freezing, no unnecessary delays - just pure indulgence, straight from our kitchen to your doorstep.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_hz8icw",
+        "heading_74e6Wd",
+        "highlight_text_NK3wrm",
+        "text_LxfgPK"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Image_8.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 72,
+        "padding_bottom": 100
+      }
+    },
+    "delivery_shipping_table_3epdYF": {
+      "type": "delivery-shipping-table",
+      "blocks": {
+        "row_tQLLJr": {
+          "type": "row",
+          "settings": {
+            "heading": "<h4>Delivery United Kingdom</h4>",
+            "heading-right": "<h4>Timescale</h4>",
+            "custom-class": "border-none"
+          }
+        },
+        "row_PF896K": {
+          "type": "row",
+          "settings": {
+            "heading": "<p>Standard Delivery: £4</p>",
+            "heading-right": "<p>2 to 5 working days</p>",
+            "custom-class": ""
+          }
+        },
+        "row_FekjHy": {
+          "type": "row",
+          "settings": {
+            "heading": "<p>Express Delivery: £6</p>",
+            "heading-right": "<p>Dispatched using a 24 hour service. Orders placed after 12:30pm will be dispatched on the next working day.</p>",
+            "custom-class": ""
+          }
+        },
+        "row_KMFcAe": {
+          "type": "row",
+          "settings": {
+            "heading": "<h4>Delivery Europe</h4>",
+            "heading-right": "<h4>Timescale</h4>",
+            "custom-class": "border-none"
+          }
+        },
+        "row_xEpkcK": {
+          "type": "row",
+          "settings": {
+            "heading": "<p>Standard Delivery: £6.50</p>",
+            "heading-right": "<p>Up to 14 working days</p>",
+            "custom-class": ""
+          }
+        },
+        "row_NECERV": {
+          "type": "row",
+          "settings": {
+            "heading": "<p>Express Delivery: £12</p>",
+            "heading-right": "<p>2-5 working days. Order by 1pm</p>",
+            "custom-class": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_tQLLJr",
+        "row_PF896K",
+        "row_FekjHy",
+        "row_KMFcAe",
+        "row_xEpkcK",
+        "row_NECERV"
+      ],
+      "name": "t:sections.deliveryshipping.presets.name",
+      "settings": {
+        "heading_size": "h1",
+        "text_style": "body",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_fqpEGD": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_gjfHJX": {
+          "type": "caption",
+          "settings": {
+            "caption": "Tracking",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_zEY7gb": {
+          "type": "heading",
+          "settings": {
+            "heading": "Keep tabs on your delivery",
+            "heading_size": "h1"
+          }
+        },
+        "highlight_text_gfEDhA": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p>As chocolatiers, we strive to master the craft of fine chocolate. Each brownie is made with care, attention, and a commitment to quality.</p>"
+          }
+        },
+        "text_eceLyF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our Six Steps to Chocolate Perfection:</p>",
+            "text_style": "body"
+          }
+        },
+        "smaller_image_agU6Fw": {
+          "type": "smaller-image",
+          "settings": {
+            "smaller-image": "shopify://shop_images/Layer_1.png",
+            "smaller-image-two": "shopify://shop_images/svg2.png"
+          }
+        },
+        "extra_text_6wRawX": {
+          "type": "extra-text",
+          "settings": {
+            "extra-text": "<p>Every bite is designed to be chewy on the edges, fudgy in the centre, and bursting with real chocolate flavour -exactly as a brownie should be. No deep freezing, no unnecessary delays.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "caption_gjfHJX",
+        "heading_zEY7gb",
+        "highlight_text_gfEDhA",
+        "text_eceLyF",
+        "smaller_image_agU6Fw",
+        "extra_text_6wRawX"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Group_28.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "rich_text_Fyj9U6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_dAGtdL": {
+          "type": "heading",
+          "settings": {
+            "heading": "Problem with your order?",
+            "heading_size": "h1"
+          }
+        },
+        "button_gyDDrh": {
+          "type": "button",
+          "settings": {
+            "button_label": "Get In Touch",
+            "button_link": "shopify://pages/contact",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_dAGtdL",
+        "button_gyDDrh"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_LT7Lw7",
+    "delivery_shipping_table_3epdYF",
+    "image_with_text_fqpEGD",
+    "rich_text_Fyj9U6"
+  ]
+}

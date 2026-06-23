@@ -1,0 +1,498 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_w7hRrA": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_3EPnyE": {
+          "type": "caption",
+          "settings": {
+            "caption": "our story",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_jiMgcX": {
+          "type": "heading",
+          "settings": {
+            "heading": "A Love Affair with Chocolate",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_HnEdMH": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p></p><p>At the Best Brownie Co, we don’t just bake brownies—we aim to create moments of pure indulgence and unforgettable chocolate experiences.</p>"
+          }
+        },
+        "text_m87iF4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As passionate chocolatiers, we believe that chocolate is more than just an ingredient - it’s an art, a science, and a feeling. Every bite should tempt, melt, and linger - wrapping you in warmth, desire, and a little bit of magic. Brownies aren’t just dessert; they’re an experience - a moment to slow down, savour, and let the rich, chocolatey goodness take over.<br/><br/>We don’t stop at just brownies. We explore bold and exciting flavour pairings - from the irresistible crunch of Bischoff to rich, buttery caramels, indulgent nutty pralines, and vibrant fruit infusions. Each creation is designed to surprise and delight, bringing together premium chocolate with complementary textures and tastes.<br/><br/>Our mission is simple: to create the most delicious brownies possible, using premium ingredients and artisanal techniques. We are constantly refining our process to ensure every brownie is gooey, decadent, and unforgettable - a true celebration of fine chocolate.<br/><br/>We leave it to our customers to decide - but we hope that after just one bite, you’ll taste the difference.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_3EPnyE",
+        "heading_jiMgcX",
+        "highlight_text_HnEdMH",
+        "text_m87iF4"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_1.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_4DeX7m": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_aM3Ggc": {
+          "type": "caption",
+          "settings": {
+            "caption": "our belief",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_Dpwjbr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Freshly Baked Brownies, Delivered to You",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_XUJNrz": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p></p><p>We believe freshly baked brownies should be enjoyed at their best - rich, gooey, and full of deep chocolate flavour. That’s why we follow a fresh-bake approach, ensuring every batch is crafted and delivered with care.</p>"
+          }
+        },
+        "text_amCpNf": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Baked fresh in small batches to preserve flavour, texture, and quality.</li><li>Chilled briefly after baking to enhance texture and allow for precise cutting, ensuring each brownie is as perfect as the last.</li><li>Fast, reliable delivery - so you receive them in their freshest, most indulgent state.</li></ul><p><br/>Every bite is designed to be chewy on the edges, fudgy in the centre, and bursting with real chocolate flavour -exactly as a brownie should be. No deep freezing, no unnecessary delays - just pure indulgence, straight from our kitchen to your doorstep.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_aM3Ggc",
+        "heading_Dpwjbr",
+        "highlight_text_XUJNrz",
+        "text_amCpNf"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_2.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_fbnpxd": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_XJAxMN": {
+          "type": "caption",
+          "settings": {
+            "caption": "our story",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_LmfREG": {
+          "type": "heading",
+          "settings": {
+            "heading": "How We Create Our Brownies",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_gfL6tK": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p></p><p>As chocolatiers, we strive to master the craft of fine chocolate. Each brownie is made with care, attention, and a commitment to quality.</p>"
+          }
+        },
+        "text_t38Hjp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our Six Steps to Chocolate Perfection:<br/></p><ol><li>Make - We carefully select the finest ingredients for flavour, richness, and authenticity. No fillers, no fakes - just true chocolate craftsmanship. </li><li>Bake - Slow and steady, just enough to crisp the edges and melt the centre into pure velvet. </li><li>Chill - Never frozen - just the right cooling process to preserve texture and enhance depth of flavour. </li><li>Cut - Precision slicing, because every piece should feel like unwrapping a gift. Coat - A final kiss of indulgence - be it a drizzle, a crunch, or something unexpected. </li><li>Pack & Send -  Wrapped with care, sent with love, arriving fresh and ready to delight.<br/></li></ol><p>Our process is always evolving as we continue perfecting our craft to bring you the most luxurious chocolate experience possible.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_XJAxMN",
+        "heading_LmfREG",
+        "highlight_text_gfL6tK",
+        "text_t38Hjp"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_3.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_jUXqcx": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_jRqqnQ": {
+          "type": "caption",
+          "settings": {
+            "caption": "our belief",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_Lqnw4q": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Finest Ingredients for Brownies Worth Savoring",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_twbLpW": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p></p><p>We are dedicated to creating brownies that taste incredible without cutting corners.</p>"
+          }
+        },
+        "text_j7Xdbi": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>No cheap shortcuts, ever. The right chocolate, butter, and flour make all the difference.</li><li>Ethically sourced ingredients. Because indulgence should feel as good inside as it tastes.</li><li>Real flavours, real textures. No artificial nonsense - just pure, rich, chocolatey goodness.<br/></li></ul><p>As chocolatiers, we work with a range of fine chocolates, carefully selecting the best to suit the experience we want to create. From classic Belgian chocolates with smooth, creamy notes to bold, single-origin varieties with deep, complex flavours, every chocolate we use is chosen with purpose. Whether it’s the rich intensity of an Ecuadorian cacao or the subtle caramel undertones of a Madagascan bean, we explore different origins and profiles to enhance depth, texture, and indulgence in every bite.<br/> <br/>We are always exploring, experimenting, and refining our craft to bring out the very best in every brownie -because great chocolate deserves to be treated with respect.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_jRqqnQ",
+        "heading_Lqnw4q",
+        "highlight_text_twbLpW",
+        "text_j7Xdbi"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_4.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_mYNTtp": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_ijKfVA": {
+          "type": "caption",
+          "settings": {
+            "caption": "our story",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_cpBrc3": {
+          "type": "heading",
+          "settings": {
+            "heading": "Brownies for Every Taste & Every Occasion",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_9Mzatc": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p></p><p>We believe chocolate should be an experience for everyone - from the nostalgic sweetness we loved as children to the deep, complex flavours we crave as we grow.</p>"
+          }
+        },
+        "text_9LxKVz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our brownies, brownie bites, and bars are designed to cater to every kind of chocolate lover. Whether you love rich, silky milk chocolate, dark and intense cocoa, or the playful contrast of sweet and salty, we have something to satisfy every palate.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_ijKfVA",
+        "heading_cpBrc3",
+        "highlight_text_9Mzatc",
+        "text_9LxKVz"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_5.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_6EJrEA": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_W8nNh4": {
+          "type": "caption",
+          "settings": {
+            "caption": "our belief",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_XAPcQ6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Brownies, Brownie Bites & Brownie Bars - A Chocolate Experience Like No Other",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_gkUC7y": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p></p><p>Why limit indulgence to just one format? We offer brownies in all shapes and sizes to suit every craving:</p>"
+          }
+        },
+        "text_PRYQFX": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Brownies - Our classic, hand-finished treats, enrobed in rich chocolate and crafted for pure indulgence. </li><li>Brownie Bites - Perfectly portioned pieces, wrapped in chocolate for a satisfying, melt-in-your-mouth experience -ideal for snacking or sharing. </li><li>Brownie Bars - A more indulgent way to enjoy brownies, with layers of texture and chocolate, wrapped in a sleek, satisfying bar format.<br/></li></ul><p>Each of our products is crafted to elevate the brownie experience - whether you’re treating yourself, gifting a loved one, or sharing a moment of indulgence with family and friends.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_W8nNh4",
+        "heading_XAPcQ6",
+        "highlight_text_gkUC7y",
+        "text_PRYQFX"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_6.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_f9Eq33": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_8dJqkm": {
+          "type": "caption",
+          "settings": {
+            "caption": "our story",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_KATApq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Made by Expert Chocolatiers Who Love Brownies as Much as You Do",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_BiNaza": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": "<p></p><p>We are obsessed with chocolate. We dream in cocoa, butter, and deep, velvety ganache.</p>"
+          }
+        },
+        "text_nAxzDh": {
+          "type": "text",
+          "settings": {
+            "text": "<p>And brownies? They are our love language.<br/> <br/>We are a team of dedicated chocolatiers and brownie lovers, passionate about flavour, texture, and the joy of indulgence. While we are constantly learning and perfecting our craft, our goal is simple:<br/><br/>To make every bite the most indulgent, fresh, and ethically crafted experience possible.<br/> <br/>So unwrap. Take a breath. Let the chocolate melt on your tongue.<br/>And don’t rush - this moment is yours.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_8dJqkm",
+        "heading_KATApq",
+        "highlight_text_BiNaza",
+        "text_nAxzDh"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_1.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_X7NmpF": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_NYEgwB": {
+          "type": "caption",
+          "settings": {
+            "caption": "our belief",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_BdxL8c": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why Choose Our Brownies?",
+            "heading_size": "h2"
+          }
+        },
+        "highlight_text_NLRBc6": {
+          "type": "highlight-text",
+          "settings": {
+            "highlight-text": ""
+          }
+        },
+        "text_Xch3XC": {
+          "type": "text",
+          "settings": {
+            "text": "<p></p><ul><li>Crafted by passionate chocolatiers—because the best brownies start with great chocolate and even greater care.</li><li>Baked fresh to order - we don’t cut corners, and we don’t compromise on quality. </li><li>Fast, reliable delivery - from oven to your door in 48 hours or less.</li><li>Ethically sourced ingredients - because indulgence should be guilt-free.</li><li>No artificial nonsense - just real, deep chocolate flavour..<br/> <br/></li></ul><p>If you’re looking for handcrafted brownies delivered straight to your door, we’d love for you to try ours.<br/> <br/>Now the only question is… which one will you try first? </p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_NYEgwB",
+        "heading_BdxL8c",
+        "highlight_text_NLRBc6",
+        "text_Xch3XC"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Image_7.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_e6t6qx": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Wr4enR": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Explore our Range:</p>"
+          }
+        },
+        "button_Kbch6J": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "text_Wr4enR",
+        "button_Kbch6J"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_w7hRrA",
+    "image_with_text_4DeX7m",
+    "image_with_text_fbnpxd",
+    "image_with_text_jUXqcx",
+    "image_with_text_mYNTtp",
+    "image_with_text_6EJrEA",
+    "image_with_text_f9Eq33",
+    "image_with_text_X7NmpF",
+    "rich_text_e6t6qx"
+  ]
+}

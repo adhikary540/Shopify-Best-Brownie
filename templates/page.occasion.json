@@ -1,0 +1,135 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_UgFPcC": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XDNQi3": {
+          "type": "heading",
+          "settings": {
+            "heading": "Brownies for Every Occasion",
+            "heading_size": "h1"
+          }
+        },
+        "text_dVyAfj": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Indulge in our signature Brownie – a unique creation where our rich, fudgey brownies meets our gourmet marshmallows, crafted exclusively by us. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_XDNQi3",
+        "text_dVyAfj"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 70,
+        "padding_bottom": 60
+      }
+    },
+    "collection_list_NLiRai": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_FfxqR7": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "mothers-day"
+          }
+        },
+        "featured_collection_a9y8mp": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "ramadan"
+          }
+        },
+        "featured_collection_HXhrE4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "christmas"
+          }
+        },
+        "featured_collection_AgMxFa": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "wedding"
+          }
+        },
+        "featured_collection_i8fwtM": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "for-the-one-you-love"
+          }
+        },
+        "featured_collection_LgBCbY": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "birthday"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_FfxqR7",
+        "featured_collection_a9y8mp",
+        "featured_collection_HXhrE4",
+        "featured_collection_AgMxFa",
+        "featured_collection_i8fwtM",
+        "featured_collection_LgBCbY"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "collection_list_occassion_tGYaKC": {
+      "type": "collection-list-occassion",
+      "name": "t:sections.collection-list-occ.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_UgFPcC",
+    "collection_list_NLiRai",
+    "collection_list_occassion_tGYaKC"
+  ]
+}

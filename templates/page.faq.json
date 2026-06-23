@@ -1,0 +1,119 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_DtT4QB": {
+      "type": "rich-text",
+      "blocks": {
+        "text_nK7MtN": {
+          "type": "text",
+          "settings": {
+            "text": "<h1><a href=\"#\" title=\"#\">Brownie FAQ’s</a><br/>Everything you need to know</h1>"
+          }
+        },
+        "text_bULKcJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p><a href=\"#\" title=\"#\">Got questions? We’ve got answers.</a></p>"
+          }
+        },
+        "text_3B6yLr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Welcome to our Brownie FAQs - your go-to guide for everything you need to know about our indulgent, handcrafted brownies. Whether you’re wondering about ingredients, delivery, storage, or gifting, we’ve covered it all.<br/><br/>Can’t find what you’re looking for? - just get in touch. <a href=\"mailto:questions@bestbrownieco.com\" title=\"mailto:questions@bestbrownieco.com\">questions@bestbrownieco.com</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_nK7MtN",
+        "text_bULKcJ",
+        "text_3B6yLr"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 72,
+        "padding_bottom": 100
+      }
+    },
+    "main": {
+      "type": "main-page-faq",
+      "blocks": {
+        "fa_qs_BjYATV": {
+          "type": "FAQs",
+          "settings": {
+            "pageUrl": "ingredients-dietary-information"
+          }
+        },
+        "fa_qs_admqAx": {
+          "type": "FAQs",
+          "settings": {
+            "pageUrl": "storage-shelf-life"
+          }
+        },
+        "fa_qs_DJwnYa": {
+          "type": "FAQs",
+          "settings": {
+            "pageUrl": "brownie-delivery-shipping"
+          }
+        },
+        "fa_qs_UkcMcG": {
+          "type": "FAQs",
+          "settings": {
+            "pageUrl": "gifting-special-occasions"
+          }
+        },
+        "fa_qs_QTciDr": {
+          "type": "FAQs",
+          "settings": {
+            "pageUrl": "faq-answer-page"
+          }
+        }
+      },
+      "block_order": [
+        "fa_qs_BjYATV",
+        "fa_qs_admqAx",
+        "fa_qs_DJwnYa",
+        "fa_qs_UkcMcG",
+        "fa_qs_QTciDr"
+      ],
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "two_grid_custom_section_RdqKaF": {
+      "type": "two-grid-custom-section",
+      "settings": {
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "gift-image-one": "shopify://shop_images/Box_2.png",
+        "heading-one": "Have you Read our Blog?",
+        "content-one": "<p>Explore our range of gifts for every special occasion. </p>",
+        "button_label_one": "Read More",
+        "button_link_one": "shopify://blogs/behind-the-bake",
+        "gift-image-two": "shopify://shop_images/Rectangle_30.png",
+        "heading-two": "Start Exploring",
+        "content-two": "<p>16 flavours, choose for brownies, bars or bites. Ideal for gifts or for the ultimate indulgence at home or at work.</p>",
+        "button_label_two": "Shop Now",
+        "button_link_two": "shopify://collections/all"
+      }
+    }
+  },
+  "order": [
+    "rich_text_DtT4QB",
+    "main",
+    "two_grid_custom_section_RdqKaF"
+  ]
+}

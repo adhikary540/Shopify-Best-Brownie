@@ -1,0 +1,133 @@
+{{ 'section-main-page.css' | asset_url | stylesheet_tag }}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+   
+{%- endstyle -%}
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> 
+<div class="page-width page-width--narrow section-{{ section.id }}-padding">
+  
+  <div class="rte{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+     {% comment %}{{ page.content }} {% endcomment %} 
+    <div class="container faq-container">  
+        <div class="sidebar">
+            <ul class="tabs">
+              {%- for block in section.blocks -%}
+                <li class="tab {% if forloop.index == 1 %}active{% endif %}"  data-tab="tab{{ forloop.index }}">{{ pages[block.settings.pageUrl].title }} </li>
+               {%- endfor -%}
+            </ul>
+        </div>
+        <div class="content">
+          {%- for block in section.blocks -%}
+            <div class="tab-content {% if forloop.index == 1 %}active{% endif %}" id="tab{{ forloop.index }}">
+                <h1>{{ pages[block.settings.pageUrl].title }}</h1>
+                <div class="accordion">
+                    {{ pages[block.settings.pageUrl].content }}
+                </div>
+            </div> 
+          {%- endfor -%}
+        </div>
+    </div>
+    
+  </div>
+</div>
+
+<script>
+  $(document).ready(function() {
+    // Function to activate tab by tabId
+    function activateTab(tabId) {
+      $('.tab').removeClass('active');
+      $('.tab[data-tab="' + tabId + '"]').addClass('active');
+
+      $('.tab-content').removeClass('active');
+      $('#' + tabId).addClass('active');
+    }
+
+    // Detect touch device (mobile) by presence of touch events
+    var isTouchDevice = ('ontouchstart' in window || navigator.maxTouchPoints > 0 || navigator.msMaxTouchPoints > 0);
+
+    if (isTouchDevice) {
+      // Mobile/Touch devices - use click event
+      $('.tab').on('click', function() {
+        var tabId = $(this).data('tab');
+        activateTab(tabId);
+      });
+    } else {
+      // Desktop - use hover event
+      $('.tab').hover(
+        function() {
+          var tabId = $(this).data('tab');
+          activateTab(tabId);
+        },
+        function() {
+          // Optionally keep active tab or revert to default
+          // Leave empty to keep the hovered tab active on mouse leave
+        }
+      );
+    }
+
+    // Accordion click behavior (unchanged)
+    $('.accordion-header').click(function() {
+      $(this).next('.accordion-content').slideToggle();
+      $(this).toggleClass('active');
+      $(this).find('i').toggleClass('fa-chevron-down fa-chevron-up');
+    });
+  });
+</script>
+
+{% schema %}
+  {
+  "name": "t:sections.main-page-faq.name",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+    "blocks": [
+    {
+      "type": "FAQs",
+      "name": "FAQ Pages",
+      "settings": [
+        {
+          "type": "page",
+          "id": "pageUrl",
+          "label": "PAGE URL"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
